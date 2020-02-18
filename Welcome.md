@@ -10,7 +10,11 @@ The main goals of this project are:
 
 3. To develop a culture of peer-led learning by teaming more experienced developers with those who have less work experience on actual problems and features.  We want to foster not only full-fledged mentorships through the application itself but smaller, mini-mentorships during it's development.
 
+
+***
+
+
 If you're a CodeHub member and want to get involved here's the information you need:
 
-* [Contributing](https://github.com/CodeHubOrg/codehub-mentorships/wiki/Contributing)(start here!)
+* [Contributing](https://github.com/CodeHubOrg/codehub-mentorships/wiki/Contributing) (start here!)
 
