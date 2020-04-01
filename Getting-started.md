@@ -13,8 +13,11 @@ Cd into the _laradock_ directory and copy the _env-example_ file to _.env_:
 cd laradock
 cp env-example .env
 ```
-
-
- 
+In the _.env_ file, you add the path to the project directory at the top: 
+```
+APP_CODE_PATH_HOST=../codehub-mentorships/
+```
+Still inside the _laradock_ directory, start up the containers with `docker-compose up -d nginx mysql`     
+Enter the workspace container: `docker-compose exec workspace bash`
 
 
