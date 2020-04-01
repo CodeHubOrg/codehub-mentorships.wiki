@@ -1,6 +1,6 @@
 # Getting started
 
-These are some instructions on how to get set up. We will use [Laradock](https://laradock.io/) in this case, but you should be able to apply this to other environments.
+These are some instructions on how to get set up. We will use [Laradock](https://laradock.io/) in this case. If you just need instructions how to get Laravel and the React app running, you can skip the first part, and start from installing Laravel with `composer install`.
 
 To use Laradock, make sure you have [Docker](https://docs.docker.com/install/) and [Docker-compose](https://docs.docker.com/compose/install/) installed.
 
@@ -17,7 +17,28 @@ In the _.env_ file, you add the path to the project directory at the top:
 ```
 APP_CODE_PATH_HOST=../codehub-mentorships/
 ```
-Still inside the _laradock_ directory, start up the containers with `docker-compose up -d nginx mysql`     
-Enter the workspace container: `docker-compose exec workspace bash`
+Still inside the _laradock_ directory, start up the containers with 
+```docker-compose up -d nginx mysql```     
+Enter the workspace container (this container has access to the files from the project repo): 
+```docker-compose exec workspace bash```
+
+Install Laravel with 
+```composer install```
+
+Open another terminal or tab, and cd into your project directory; copy _.env.example_ to _.env_: 
+```
+cd ..
+cd codehub-mentorships
+cp .env-exmaple .env
+```
+Once you have an .env file in place, you can generate a key for the Laravel app, which will automatically be written to that file. Go back to your workspace container and run:
+```
+php artisan key:generate
+```
+
+
+
+
+
 
 
