@@ -43,7 +43,7 @@ Once you have an .env file in place, you can generate a key for the Laravel app,
 ```
 php artisan key:generate
 ```
-Now you should be able to see default front page of a Laravel app at _http://localhost/_.
+Now you should be able to see the default front page of a Laravel app at _http://localhost/_.
 
 ## Frontend
 
