@@ -17,13 +17,19 @@ In the _.env_ file, you add the path to the project directory at the top:
 ```
 APP_CODE_PATH_HOST=../codehub-mentorships/
 ```
-Still inside the _laradock_ directory, start up the containers with 
-```docker-compose up -d nginx mysql```     
-Enter the workspace container (this container has access to the files from the project repo): 
-```docker-compose exec workspace bash```
+Still inside the _laradock_ directory, start up the containers with       
+```
+docker-compose up -d nginx mysql
+```     
+Enter the workspace container (this container has access to the files from the project repo):       
+```
+docker-compose exec workspace bash
+```
 
-Install Laravel with 
-```composer install```
+Install Laravel with      
+```
+composer install
+```
 
 Open another terminal or tab, and cd into your project directory; copy _.env.example_ to _.env_: 
 ```
