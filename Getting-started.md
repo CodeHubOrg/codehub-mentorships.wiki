@@ -51,7 +51,7 @@ From the root of the project, run `npm install` or `yarn` to install the depende
 
 To build the app, run `npm run dev` and if you want to rebuild the app on save, `npm run watch` (`yarn dev` or `yarn watch`)
 
-You can currnetly see a page with some components we have started building, at _localhost/admin_ but we will change this soon to dedicated pages.
+You can currently see a page with some components we have started building, at _localhost/admin_ but we will change this soon to dedicated pages.
 
 
 
