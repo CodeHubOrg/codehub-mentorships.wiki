@@ -6,9 +6,9 @@ To use Laradock, make sure you have [Docker](https://docs.docker.com/install/) a
 
 We are going to follow the instructions on the Laradock site here (single new project): https://laradock.io/getting-started/#A2
 
-So you do `git clone https://github.com/laradock/laradock.git`, which creates a laradock directory. Staying in the same directory, clone the repo for the app: `git clone https://github.com/CodeHubOrg/codehub-mentorships` After this, you will have `laradock` and `codehub-mentorships` subdirectories. 
+So you do `git clone https://github.com/laradock/laradock.git`, which creates a _laradock_ directory. Staying in the same directory, clone the repo for the app: `git clone https://github.com/CodeHubOrg/codehub-mentorships` After this, you will have _laradock_ and _codehub-mentorships_ subdirectories. 
 
-Cd into the laradock directory and copy the env-example file to .env:
+Cd into the _laradock_ directory and copy the _env-example_ file to _.env_:
 ```
 cd laradock
 cp env-example .env
