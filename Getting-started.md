@@ -1,5 +1,7 @@
 # Getting started
 
+## Backend
+
 These are some instructions on how to get set up. We will use [Laradock](https://laradock.io/) in this case. If you just need instructions how to get Laravel and the React app running, you can skip the first part, and start from installing Laravel with `composer install`.
 
 To use Laradock, make sure you have [Docker](https://docs.docker.com/install/) and [Docker-compose](https://docs.docker.com/compose/install/) installed.
@@ -41,9 +43,15 @@ Once you have an .env file in place, you can generate a key for the Laravel app,
 ```
 php artisan key:generate
 ```
+Now you should be able to see default front page of a Laravel app at _http://localhost/_.
 
+## Frontend
 
+From the root of the project, run `npm install` or `yarn` to install the dependencies.
 
+To build the app, run `npm run dev` and if you want to rebuild the app on save, `npm run watch` (`yarn dev` or `yarn watch`)
+
+You can currnetly see a page with some components we have started building, at _localhost/admin_ but we will change this soon to dedicated pages.
 
 
 
