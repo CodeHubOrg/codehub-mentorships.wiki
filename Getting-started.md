@@ -52,6 +52,7 @@ Now you should be able to see the default front page of a Laravel app at _http:/
 
 #### To start or stop the docker containers
 Go into the laradock directory in your terminal.
+
 To start the containers:
 ```
 docker-compose up -d nginx mysql 
