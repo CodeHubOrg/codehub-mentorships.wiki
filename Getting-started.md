@@ -50,6 +50,18 @@ php artisan key:generate
 ```
 Now you should be able to see the default front page of a Laravel app at _http://localhost/_.
 
+#### To start or stop the docker containers
+Go into the laradock directory in your terminal.
+To start the containers:
+```
+docker-compose up -d nginx mysql 
+```
+
+To stop the containers:
+```
+docker-compose down
+```
+
 ## Frontend
 
 From the root of the project, run `npm install` or `yarn` to install the dependencies.
