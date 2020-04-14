@@ -42,7 +42,7 @@ Open another terminal or tab, and cd into your project directory; copy _.env.exa
 ```
 cd ..
 cd codehub-mentorships
-cp .env-exmaple .env
+cp .env.example .env
 ```
 Once you have an .env file in place, you can generate a key for the Laravel app, which will automatically be written to that file. Go back to your workspace container and run:
 ```
