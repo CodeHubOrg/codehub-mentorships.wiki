@@ -10,12 +10,12 @@ Below are the configurations for the two _.env_ files. It does not matter what y
 _codehub-mentorships/.env_:                    
 
 ```
-- DB_CONNECTION=mysql
-- DB_HOST=mysql
-- DB_PORT=3306
-- DB_DATABASE=mentoring
-- DB_USERNAME=mentor
-- DB_PASSWORD=bristol
+DB_CONNECTION=mysql
+DB_HOST=mysql
+DB_PORT=3306
+DB_DATABASE=mentoring
+DB_USERNAME=mentor
+DB_PASSWORD=bristol
 ```
                    
 _laradock/.env_:                    
