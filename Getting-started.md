@@ -71,6 +71,6 @@ To build the app, run `npm run dev` and if you want to rebuild the app on save, 
 
 You can currently see a page with some components we have started building, at _localhost/admin_ but we will change this soon to dedicated pages.
 
-
+## Next step: [Set up a database for the app](https://github.com/CodeHubOrg/codehub-mentorships/wiki/Setting-up-a-MySQL-database-for-the-app)
 
 
