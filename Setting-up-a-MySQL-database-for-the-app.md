@@ -33,12 +33,12 @@ MYSQL_ENTRYPOINT_INITDB=./mysql/docker-entrypoint-initdb.d
 ```
 
 ### 2. Start docker containers with the new configuration 
-Inside the laradock folder, run `docker-compose up -d nginx mysql`
+Inside the laradock directory, run `docker-compose up -d nginx mysql`
 
 
 ### 3. Create database
-Inside laradock, run `docker-compose exec mysql mysql -u root -p`, then enter your db root password 
-This should take you onto the mysql command line inside the mysql docker container.      
+Inside laradock, run `docker-compose exec mysql mysql -u root -p`, then enter your db root password.
+This should take you onto the mysql commandline inside the _mysql_ docker container.      
 
 Now you can create the database:         
 ```
