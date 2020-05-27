@@ -54,11 +54,22 @@ This will create a _migrations_ table, and run the migrations that can be found 
 
 
 
-## Create the first user
+## 3. Create initial tables from inside the workspace container, and a first user
 
-We have no registration set up on the app yet, but if you fetch this branch you can create a first user from the commandline https://github.com/CodeHubOrg/codehub-mentorships/tree/katja/inertia-login                
-Inside the workspace docker container, run
-```php artisan make:superuser```  (at this stage just a normal user really) This will then print out email -- by default `mentoring@codehub.org.uk`­ -- and password of the user
+Enter the _workspace_ container with `docker-compose exec workspace bash`.        
+Inside the container, you should be in the `/var/www` directory
+
+Please note, if you have set up the project previously, you might have to run `composer dump-autoload` to make the class for the user seeder available. 
+
+Then you can run:
+```
+php artisan migrate:fresh --seed
+```
+This will create the database tables for the application and create a User that you can use to authenticate in the application.
+
+The login credentials for this test user are:
+
+email: test@example.com password: password
 
 After rebuilding the frontend of the app with `npm run dev` or `yarn dev`
 you should be able to use these credentials to log in at _localhost/login_
