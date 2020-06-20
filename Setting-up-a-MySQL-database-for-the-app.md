@@ -46,15 +46,8 @@ mysql>  CREATE DATABASE mentoring;
 ```
 This is all we need to do in this container; _\q_ will take you out of mysql and the container.      
 
-### 4. Create initial tables from inside the workspace container, using the php artisan tool      
-Enter the _workspace_ container with `docker-compose exec workspace bash`.        
-Inside the container, you should be in the `/var/www` directory
-Then type ```php artisan migrate```            
-This will create a _migrations_ table, and run the migrations that can be found in the app's _database/migrations_ directory_. They serve to set up _users, password_resets_ and _failed_jobs_ tables.
 
-
-
-## 3. Create initial tables from inside the workspace container, and a first user
+## 4. Create initial tables from inside the workspace container, and a first user
 
 Enter the _workspace_ container with `docker-compose exec workspace bash`.        
 Inside the container, you should be in the `/var/www` directory
