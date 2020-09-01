@@ -24,6 +24,10 @@ In the _.env_ file, you add the path to the project directory at the top:
 ```
 APP_CODE_PATH_HOST=../codehub-mentorships/
 ```
+You also need to change the PHP version to 7.4: 
+```
+PHP_VERSION=7.4
+```
 Still inside the _laradock_ directory, start up the containers with       
 ```
 docker-compose up -d nginx mysql
