@@ -20,10 +20,10 @@ DB_PASSWORD=bristol
                    
 _laradock/.env_:                    
            
-Make sure to set the version to 5.7 as otherwise it is easy to run into compatibility issues             
+           
 ```        
 ### MYSQL #################################################
-MYSQL_VERSION=5.7
+MYSQL_VERSION=8.0.21
 MYSQL_DATABASE=mentoring
 MYSQL_USER=mentor
 MYSQL_PASSWORD=bristol
