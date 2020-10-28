@@ -56,7 +56,7 @@ php artisan key:generate
 ```
 You will also need to run 
 ```
-npm run dev 
+npm run dev (or yarn dev)
 ````
 which will generate a file called mix-manifest.json in the _public_ directory. 
 
