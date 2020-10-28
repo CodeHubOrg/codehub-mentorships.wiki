@@ -47,7 +47,7 @@ mysql>  CREATE DATABASE mentoring;
 This is all we need to do in this container; _\q_ will take you out of mysql and the container.      
 
 
-## 4. Create initial tables from inside the workspace container, and a first user
+### 4. Create initial tables from inside the workspace container, and a first user
 
 Enter the _workspace_ container with `docker-compose exec workspace bash`.        
 Inside the container, you should be in the `/var/www` directory
@@ -67,7 +67,7 @@ email: test@example.com password: password
 After rebuilding the frontend of the app with `npm run dev` or `yarn dev`
 you should be able to use these credentials to log in at _localhost/login_
  
-
+## Next step: Register a new user, User and Mentorship management
 
 
 
