@@ -27,7 +27,7 @@ APP_CODE_PATH_HOST=../codehub-mentorships/
 Change the PHP version to 7.4 and set the MySQL version: 
 ```
 PHP_VERSION=7.4
-[...]
+...
 MYSQL_VERSION=8.0.21
 ```
 Still inside the _laradock_ directory, start up the containers with       
