@@ -54,14 +54,6 @@ Once you have an .env file in place, you can generate a key for the Laravel app,
 ```
 php artisan key:generate
 ```
-You will also need to run 
-```
-npm run dev (or yarn dev)
-````
-which will generate a file called mix-manifest.json in the _public_ directory. 
-
-Now you should be able to see the default front page of a Laravel app at _http://localhost/_.
-
 #### To start or stop the docker containers
 Go into the laradock directory in your terminal.
 
@@ -81,7 +73,8 @@ From the root of the project, run `npm install` or `yarn` to install the depende
 
 To build the app, run `npm run dev` and if you want to rebuild the app on save, `npm run watch` (`yarn dev` or `yarn watch`)
 
-You can currently see a page with some components we have started building, at _localhost/admin_ but we will change this soon to dedicated pages.
+Now you should be able to see the default front page of a Laravel app at _http://localhost/_.
+
 
 ## Next step: [Set up a database for the app](https://github.com/CodeHubOrg/codehub-mentorships/wiki/Setting-up-a-MySQL-database-for-the-app)
 
