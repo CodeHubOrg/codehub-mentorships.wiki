@@ -67,7 +67,7 @@ email: test@example.com password: password
 After rebuilding the frontend of the app with `npm run dev` or `yarn dev`
 you should be able to use these credentials to log in at _localhost/login_
  
-## Next step: [Register a new user, User and Mentorship management](https://github.com/CodeHubOrg/codehub-mentorships/wiki/Register-a-user-locally,-try-out-User-and-Mentorship-Management)
+## Next step: [Register a new user, try out User and Mentorship management](https://github.com/CodeHubOrg/codehub-mentorships/wiki/Register-a-user-locally,-try-out-User-and-Mentorship-Management)
 
 
 
