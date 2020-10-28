@@ -24,9 +24,11 @@ In the _.env_ file, you add the path to the project directory at the top:
 ```
 APP_CODE_PATH_HOST=../codehub-mentorships/
 ```
-You also need to change the PHP version to 7.4: 
+Change the PHP version to 7.4 and set the MySQL version: 
 ```
 PHP_VERSION=7.4
+[...]
+MYSQL_VERSION=8.0.21
 ```
 Still inside the _laradock_ directory, start up the containers with       
 ```
